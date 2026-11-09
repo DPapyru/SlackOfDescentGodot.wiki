@@ -15,6 +15,7 @@ Slack of Descent 的 Godot 4 / C# 运行时与编辑器重实现。仓库不包�
 - [Build and Export](Build-and-Export)
 - [Modding](Modding)
 - [Action Editor](Action-Editor)
+- [状态与片段](状态与片段)
 - [设计决策](Decisions)
 
 ## 门禁
