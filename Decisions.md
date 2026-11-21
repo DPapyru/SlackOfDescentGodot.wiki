@@ -33,6 +33,8 @@
 | 术语：状态与片段分列；界面只出现「片段 / 动作」，「状态」只出现在 TOML 与 Wiki | 已定 | [#34 (2026-11-09 08:24Z)](https://github.com/DPapyru/SlackOfDescentGodot/issues/34#issuecomment-6735527644)、[状态与片段](状态与片段) |
 | Runtime：`NativeEntityDefinition` 增加原生基对象（`BaseObject`），Mod 实体可声明继承原版对象；绳生物挂 `objEnemyDoll` 家族，命中、伤害与死亡走原版流程（若继承的原版事件产生不可控副作用，回滚为 Mod 侧命中检测） | 已定 | [#128 (2026-11-21 02:36Z)](https://github.com/DPapyru/SlackOfDescentGodot/issues/128#issuecomment-7056037762) |
 | Runtime：在伤害结算处提供 Mod 可介入的修正接口，原生子弹命中也经过它（用于「跳跃中伤害 ×10」等规则），不在 Mod 侧用 `WEAK` 打补丁 | 已定 | [#128 (2026-11-21 02:50Z)](https://github.com/DPapyru/SlackOfDescentGodot/issues/128#issuecomment-7056195097) |
+| Runtime：实体声明的原生基对象只贡献家族判定（`IsObject` / `Select` / `collision_line`），不继承也不执行原版 Create/Step/Destroy 事件（合成对象 events 清空、parent -100）；原版命中与伤害结算原样作用 | 待 ACK | [#129 (2026-11-21 03:55Z)](https://github.com/DPapyru/SlackOfDescentGodot/issues/129#issuecomment-7056914978) |
+| Runtime：原生子弹伤害在 `objects/objBullet/3/1/0` 的 HP 减法右值处经宿主 `native_damage(...)` 回调 `combat.damage` 修正（Before：目标 / 攻击者(source 实例) / 原始伤害，返回值即最终伤害；无处理器或抛错原值透传；GML 结构不符启动 fail-fast）；`instance_create` 在 Mod 服务存在时记录 `creator` 供攻击者溯源 | 待 ACK | [#130 (2026-11-21 03:55Z)](https://github.com/DPapyru/SlackOfDescentGodot/issues/130#issuecomment-7056918897) |
 
 ## 术语
 
