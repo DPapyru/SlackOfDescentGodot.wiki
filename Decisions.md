@@ -31,6 +31,8 @@
 | 状态机：动作编辑器主界面不提供状态 / 状态机编辑；`States / Transitions / Parameters` 数据保留、只在「原始数据」TOML 可编辑；运行时语义不变；可视化状态机等官方 MotionGraph 示例 Mod 落地后按需求评估 | 已定 | [#34 (2026-11-09 08:14Z)](https://github.com/DPapyru/SlackOfDescentGodot/issues/34#issuecomment-6735361853)、[#34 (2026-11-09 08:24Z)](https://github.com/DPapyru/SlackOfDescentGodot/issues/34#issuecomment-6735527644) |
 | 官方 MotionGraph 示例 Mod 承载状态机语义，由维护者在编辑器稳定后实现 | 已定 | [#34 (2026-11-09 08:24Z)](https://github.com/DPapyru/SlackOfDescentGodot/issues/34#issuecomment-6735527644) |
 | 术语：状态与片段分列；界面只出现「片段 / 动作」，「状态」只出现在 TOML 与 Wiki | 已定 | [#34 (2026-11-09 08:24Z)](https://github.com/DPapyru/SlackOfDescentGodot/issues/34#issuecomment-6735527644)、[状态与片段](状态与片段) |
+| Runtime：`NativeEntityDefinition` 增加原生基对象（`BaseObject`），Mod 实体可声明继承原版对象；绳生物挂 `objEnemyDoll` 家族，命中、伤害与死亡走原版流程（若继承的原版事件产生不可控副作用，回滚为 Mod 侧命中检测） | 已定 | [#128 (2026-11-21 02:36Z)](https://github.com/DPapyru/SlackOfDescentGodot/issues/128#issuecomment-7056037762) |
+| Runtime：在伤害结算处提供 Mod 可介入的修正接口，原生子弹命中也经过它（用于「跳跃中伤害 ×10」等规则），不在 Mod 侧用 `WEAK` 打补丁 | 已定 | [#128 (2026-11-21 02:50Z)](https://github.com/DPapyru/SlackOfDescentGodot/issues/128#issuecomment-7056195097) |
 
 ## 术语
 
